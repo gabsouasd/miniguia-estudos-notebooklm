@@ -13,6 +13,7 @@ CURADORIA DE FONTES:
 - https://professional.dce.harvard.edu/blog/8-ways-you-can-improve-your-communication-skills/
 
 ENGENHARIA DE PROMPTS:
+
 **Pergunta 1** - Como posso reestruturar minha explicação técnica para que um gestor de negócios tome uma decisão em 2 minutos sem precisar entender o código ou a infraestrutura?
 Variações:
 - Como substituir o 'passo a passo' técnico pela entrega de valor em apresentações executivas relâmpago?
