@@ -43,6 +43,7 @@ GLOSSÁRIO:
 9. Protocolo BLUF (Bottom Line Up Front): Dentro do notebook, existe a diretriz para a IA sempre priorizar a conclusão em qualquer rascunho de fala ou e-mail que ela te ajudar a escrever.
 
 PROMPTS REUTILIZÁVEIS:
+
 **Prompt1:** "Aja como um gestor de negócios crítico e pragmático. Com base nos conteúdos anexados nessa base e formule 3 perguntas desafiadoras que foquem em riscos ou custos. Após eu responder, avalie se minha resposta foi assertiva ou se usei 'minimizadores' que sabotam minha autoridade técnica."
 
 **Prompt2:** "Compare meu objetivo de oratória com as fontes que subi até agora. Quais temas ou técnicas de comunicação assertiva ainda não foram explorados ou detalhados nestes documentos? Sugira o que devo pesquisar a seguir para acelerar minha senioridade profissional."
